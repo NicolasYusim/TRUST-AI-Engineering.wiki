@@ -14,7 +14,7 @@ Review the local and published copies before selecting `--run-source local` or `
 
 ## Python cannot import trustlib
 
-A pipx install isolates the CLI. Install the package in the same environment as the evaluation script. [Create a local example](Quickstart).
+A pipx install isolates the CLI. Install the package in the same environment as the evaluation script. [Create a local example](https://github.com/NicolasYusim/TRUST-AI-Engineering/wiki/Quickstart).
 
 ## The inventory is missing or changed
 
@@ -22,4 +22,8 @@ Generate a candidate with `trust inventory`. Compare it to the previous file, re
 
 ## A file was skipped during privacy review
 
-Inspect its contents and metadata separately. Avoid sharing raw logs or an archive of the working directory. [Privacy checklist](Privacy).
+Inspect its contents and metadata separately. Avoid sharing raw logs or an archive of the working directory. [Privacy checklist](https://github.com/NicolasYusim/TRUST-AI-Engineering/wiki/Privacy).
+
+## A published record cannot be read
+
+An incomplete archive warning in `trust explain` means some dependencies may be missing from its output. Inspect the damaged JSON separately. Use `trust verify MANIFEST --run-id ID` to decide whether a particular record can be trusted. A damaged required record still blocks verification.
