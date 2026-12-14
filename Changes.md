@@ -1,15 +1,15 @@
-# T.R.U.S.T. 0.3.2
+# T.R.U.S.T. 0.3.3
 
-## Check the units before trusting the result
+## Run your first check
 
-A classification score could previously be accepted as latency or cost under a mismatched gate. Preflight and verification now reject those combinations. Review [metric support](https://github.com/NicolasYusim/TRUST-AI-Engineering/wiki/Metrics), classification counts and warnings about producer results.
+The [one-file setup](https://github.com/NicolasYusim/TRUST-AI-Engineering/wiki/Quickstart) copies three separate shell commands. Watch the [terminal workflow](https://github.com/NicolasYusim/TRUST-AI-Engineering/wiki/Media) to see how a changed file invalidates a saved report. The [fifth case](https://github.com/NicolasYusim/TRUST-AI-Engineering/wiki/Boundary) shows why a current report can still miss an important example.
 
-## Reproduce a complete evaluation
+## Stop timed-out helpers
 
-Start with [the offline project](https://github.com/NicolasYusim/TRUST-AI-Engineering/wiki/Full). A damaged archive now produces an incomplete-analysis warning in `trust explain`. Required runs still fail verification when invalid. Use `trust import --strict` for additional checks on external exports.
+On POSIX, a timeout now ends the test runner’s process group, including helpers that hold the output pipes open. Windows uses best-effort process tree cleanup. The CLI, manifests, result formats and SQLite schema stay compatible.
 
-## Explore the fifth case
+## Interpret a passing score
 
-Follow the [two decision lines](https://github.com/NicolasYusim/TRUST-AI-Engineering/wiki/Boundary) or [watch the films](https://github.com/NicolasYusim/TRUST-AI-Engineering/wiki/Media). The browser follows the same four recorded verdicts as the Python CLI.
+[Check support](https://github.com/NicolasYusim/TRUST-AI-Engineering/wiki/Metrics) before relying on a class score. The new example sets `min_support` explicitly and distinguishes the size of a sample from the denominator of precision.
 
-[Previous versions](https://github.com/NicolasYusim/TRUST-AI-Engineering/blob/v0.3.2/CHANGELOG.md) · [Upgrade notes](https://github.com/NicolasYusim/TRUST-AI-Engineering/wiki/Privacy)
+[Previous versions](https://github.com/NicolasYusim/TRUST-AI-Engineering/blob/v0.3.3/CHANGELOG.md) · [Upgrade notes](https://github.com/NicolasYusim/TRUST-AI-Engineering/wiki/Privacy)

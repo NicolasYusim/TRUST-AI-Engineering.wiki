@@ -10,5 +10,5 @@
 - [Read the two decision lines](Boundary)
 - [Share a check safely](Privacy)
 - [Troubleshooting](Troubleshooting)
-- [The Fifth Case](Media)
-- [T.R.U.S.T. 0.3.2](Changes)
+- [Watch T.R.U.S.T. in action](Media)
+- [T.R.U.S.T. 0.3.3](Changes)
